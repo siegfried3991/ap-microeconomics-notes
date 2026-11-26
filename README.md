@@ -137,3 +137,7 @@ Open [the Reading Lab](https://siegfried3991.github.io/ap-microeconomics-notes/r
 - **Exhortation**, credited to George Saunders: the complete reading, a colour matched right-margin annotation viewer, 110 original analytical questions with illustrations and explanatory feedback, and a marked-up Word study copy.
 
 These assigned-reading transcriptions were prepared from user-supplied pages. Original authors and translators retain their rights. Worksheet scans, student identifiers and handwritten marginalia are excluded. Teaching commentary and questions are independent learning aids. The reading labs save practice separately in browser storage; they do not change the main MicroQuest cloud checkpoint. Recall confidence is self-reported and written responses are not automatically graded.
+
+## Suffering, Morality and Blind Obedience · Exam Preparation
+
+[Open the revision guide](https://siegfried3991.github.io/ap-microeconomics-notes/reading-lab/suffering-morality/). Original practice for Kafka’s *In the Penal Colony* and E. Lily Yu’s *The Wretched and the Beautiful*: four practice prompts, eight essay plans, four PEEEL model paragraphs, an evidence bank, checked Prezi notes, fifteen recall cards and ten exercises. Chinese explanations accompany English writing practice. Practice prompts are distinguished from the supplied teacher question. Source links are included; worksheet scans and student identifiers are not published.
